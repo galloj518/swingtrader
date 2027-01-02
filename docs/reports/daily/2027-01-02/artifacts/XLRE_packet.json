@@ -1,0 +1,1249 @@
+{
+  "symbol": "XLRE",
+  "provider_symbol": "XLRE",
+  "state": "BASE",
+  "groups": "sector_etfs",
+  "is_portfolio": false,
+  "is_watchlist": false,
+  "is_non_equity": false,
+  "eligible": true,
+  "rejection_reasons": null,
+  "rejection_reasons_list": [],
+  "eligibility_warnings": null,
+  "eligibility_warnings_list": [],
+  "freshness_label": "fresh",
+  "is_fresh": true,
+  "is_extended": false,
+  "is_stale_confirmed": false,
+  "extension_state": "not_extended",
+  "extension_reasons": null,
+  "days_in_state": 2,
+  "bucket": "pullback_long",
+  "action_label": "Actionable on pullback",
+  "setup_classification": "Constructive pullback",
+  "setup_key": "constructive_pullback",
+  "promotion_reason": "Trend remains constructive while price works through a pullback",
+  "demotion_reason": "far_from_pivot (3.4 ATR from trigger zone)",
+  "route_reason": "not in a clean breakout trigger zone today",
+  "operational_readiness": "watch_pullback_zone",
+  "daily_trend_state": "above_sma50_flat",
+  "weekly_trend_state": "above_wma10_flat",
+  "trend_health": "constructive",
+  "freshness_maturity": "primed",
+  "pullback_quality": "deep",
+  "composite_score": null,
+  "setup_score": null,
+  "trade_score": null,
+  "failure_risk": null,
+  "percentile_rank": null,
+  "close": 43.7,
+  "pivot": 45.62,
+  "atr14": 0.56,
+  "dist_to_pivot_atr": -3.4,
+  "base_length": 120,
+  "entry_lo": 45.62,
+  "entry_hi": 45.68,
+  "stop": 45.06,
+  "t1": 46.74,
+  "t2": 47.58,
+  "t3": 48.42,
+  "s1": 45.07,
+  "s2": 45.06,
+  "s3": 44.5,
+  "r1": 45.62,
+  "r2": 46.74,
+  "r3": 47.58,
+  "risk_reward_t1": "1.9x",
+  "trade_plan": {
+    "actionability_code": "WAIT_PULLBACK",
+    "actionable_now": false,
+    "entry_style": "pullback",
+    "best_entry_style": "pullback",
+    "entry_condition": "Treat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.",
+    "entry_trigger": "$45.07",
+    "entry_range": "$45.62-$45.68",
+    "alternate_pullback_entry": "$45.07",
+    "stop": "$45.06",
+    "stop_basis": "Daily close below $45.06 invalidates the setup.",
+    "stop_risk_pct": "1.3%",
+    "target_1": "$46.74",
+    "target_2": "$47.58",
+    "target_3": "$48.42",
+    "risk_reward_t1": "1.9:1",
+    "time_stop": "Let support prove itself; no fresh-entry time stop until the pullback resolves.",
+    "key_risk": "Pullback can deepen if support does not hold on the first test.",
+    "invalidation": "Daily close below $45.06 invalidates the idea.",
+    "why_now": [
+      "RS-63 is +13% vs SPY",
+      "ATR compression is supportive at the 6th percentile",
+      "Volume dry-up score 0.73 supports absorption",
+      "Accepted above YTD AVWAP by 2.8 ATR",
+      "2.7 ATR above swing-low AVWAP support"
+    ],
+    "why_not_now": [
+      "Not in a clean breakout trigger zone today"
+    ],
+    "setup_improves_if": [
+      "Holds support around $45.07 and turns back toward $45.62",
+      "Shows lighter downside volume on the pullback"
+    ],
+    "setup_weakens_if": [
+      "Loses support near $45.07",
+      "Closes below stop $45.06"
+    ],
+    "what_improves_tomorrow": [
+      "Holds support around $45.07 and turns back toward $45.62",
+      "Shows lighter downside volume on the pullback"
+    ],
+    "what_weakens_tomorrow": [
+      "Loses support near $45.07",
+      "Closes below stop $45.06"
+    ]
+  },
+  "portfolio_health": {},
+  "portfolio_guidance": null,
+  "atr_compression_pct": 6.0,
+  "volume_dryup": 0.73,
+  "daily_rs_63": 0.133,
+  "rs_class": "outperforming",
+  "close_vs_sma50": 0.006,
+  "ma_slope_direction": "rising",
+  "ytd_dist_atr": 2.8,
+  "swing_low_dist_atr": 2.7,
+  "regime_spy_trend": -1.0,
+  "operational_fresh_entry": true,
+  "final_verdict": "Constructive pullback watch. Treat this as a pullback plan, not a breakout card. Treat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.",
+  "coherence_ok": true,
+  "coherence_issues": [],
+  "packet_complete_for_surface": true,
+  "packet_completeness_issues": [],
+  "narrative": {
+    "setup": "Trend remains constructive while price works through a pullback",
+    "why": "RS-63 is +13% vs SPY; ATR compression is supportive at the 6th percentile; Volume dry-up score 0.73 supports absorption",
+    "entry": "Treat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.",
+    "risk": "Pullback can deepen if support does not hold on the first test.",
+    "targets": "$46.74 | $47.58 | $48.42",
+    "verdict": "Constructive pullback watch. Treat this as a pullback plan, not a breakout card. Treat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.",
+    "why_not_now": "Not in a clean breakout trigger zone today",
+    "ma_context": "SMA10 rising (neutral); SMA20 rising (neutral); SMA50 rising (tailwind)",
+    "avwap_context": "Swing Low: Accepted above (+2.7 ATR); YTD: Accepted above (+2.8 ATR); MTD: Testing (-0.1 ATR)"
+  },
+  "context": {
+    "ma_table": [
+      {
+        "name": "SMA5",
+        "value": 44.64,
+        "pct_dist": -2.16,
+        "slope": "rising",
+        "bias": "Stays rising if close > 45.17",
+        "need_tomorrow": 45.17,
+        "tomorrow_bias": "headwind"
+      },
+      {
+        "name": "SMA10",
+        "value": 44.37,
+        "pct_dist": -1.53,
+        "slope": "rising",
+        "bias": "Stays rising if close > 43.78",
+        "need_tomorrow": 43.78,
+        "tomorrow_bias": "neutral"
+      },
+      {
+        "name": "SMA20",
+        "value": 43.9,
+        "pct_dist": -0.45,
+        "slope": "rising",
+        "bias": "Stays rising if close > 43.47",
+        "need_tomorrow": 43.47,
+        "tomorrow_bias": "neutral"
+      },
+      {
+        "name": "SMA50",
+        "value": 43.43,
+        "pct_dist": 0.62,
+        "slope": "rising",
+        "bias": "Stays rising if close > 41.65",
+        "need_tomorrow": 41.65,
+        "tomorrow_bias": "tailwind"
+      },
+      {
+        "name": "SMA200",
+        "value": 42.9,
+        "pct_dist": 1.83,
+        "slope": "rising",
+        "bias": "Stays rising if close > 40.64",
+        "need_tomorrow": 40.64,
+        "tomorrow_bias": "tailwind"
+      },
+      {
+        "name": "EMA20",
+        "value": 43.99,
+        "pct_dist": -0.67,
+        "slope": "rising",
+        "bias": "Stays rising if close > 43.99",
+        "need_tomorrow": 43.99,
+        "tomorrow_bias": "headwind"
+      }
+    ],
+    "avwap_table": [
+      {
+        "anchor": "Swing Low",
+        "anchor_key": "swing_low",
+        "family": "swing_low",
+        "anchor_date": "2026-01-08",
+        "priority": "primary",
+        "significance": "structural",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.2,
+        "pct_dist": 3.44,
+        "distance_from_price_pct": 3.44,
+        "dist_atr": 2.685,
+        "distance_from_price_atr": 2.685,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 2.685,
+        "slope_20": 0.2979,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "YTD",
+        "anchor_key": "ytd",
+        "family": "ytd",
+        "anchor_date": "2026-01-02",
+        "priority": "primary",
+        "significance": "calendar",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.12,
+        "pct_dist": 3.61,
+        "distance_from_price_pct": 3.61,
+        "dist_atr": 2.821,
+        "distance_from_price_atr": 2.821,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 2.821,
+        "slope_20": 0.3042,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "MTD",
+        "anchor_key": "mtd",
+        "family": "mtd",
+        "anchor_date": "2026-12-01",
+        "priority": "secondary",
+        "significance": "calendar",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 43.74,
+        "pct_dist": -0.1,
+        "distance_from_price_pct": -0.1,
+        "dist_atr": -0.08,
+        "distance_from_price_atr": -0.08,
+        "role": "testing",
+        "status": "Testing",
+        "reclaim": false,
+        "stretch_atr": 0.08,
+        "slope_20": 1.1422,
+        "slope_label": "rising",
+        "closes_above_20": 0.7
+      },
+      {
+        "anchor": "Breakout Day",
+        "anchor_key": "breakout_day",
+        "family": "breakout_day",
+        "anchor_date": "2026-07-16",
+        "priority": "secondary",
+        "significance": "lifecycle",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.99,
+        "pct_dist": 1.61,
+        "distance_from_price_pct": 1.61,
+        "dist_atr": 1.26,
+        "distance_from_price_atr": 1.26,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 1.26,
+        "slope_20": 0.3702,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "Swing High",
+        "anchor_key": "swing_high",
+        "family": "swing_high",
+        "anchor_date": "2026-07-28",
+        "priority": "secondary",
+        "significance": "structural",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.93,
+        "pct_dist": 1.77,
+        "distance_from_price_pct": 1.77,
+        "dist_atr": 1.384,
+        "distance_from_price_atr": 1.384,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 1.384,
+        "slope_20": 0.4226,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "WTD",
+        "anchor_key": "wtd",
+        "family": "wtd",
+        "anchor_date": "2026-12-28",
+        "priority": "secondary",
+        "significance": "calendar",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 44.56,
+        "pct_dist": -1.97,
+        "distance_from_price_pct": -1.97,
+        "dist_atr": -1.536,
+        "distance_from_price_atr": -1.536,
+        "role": "resistance",
+        "status": "Accepted below",
+        "reclaim": null,
+        "stretch_atr": 1.536,
+        "slope_20": -1.4158,
+        "slope_label": "falling",
+        "closes_above_20": null
+      },
+      {
+        "anchor": "Ceasefire",
+        "anchor_key": "ceasefire",
+        "family": "global_event",
+        "anchor_date": "2026-03-18",
+        "priority": "macro",
+        "significance": "event",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.65,
+        "pct_dist": 2.4,
+        "distance_from_price_pct": 2.4,
+        "dist_atr": 1.873,
+        "distance_from_price_atr": 1.873,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 1.873,
+        "slope_20": 0.2977,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "War Start",
+        "anchor_key": "war_start",
+        "family": "global_event",
+        "anchor_date": "2026-03-10",
+        "priority": "macro",
+        "significance": "event",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 42.6,
+        "pct_dist": 2.52,
+        "distance_from_price_pct": 2.52,
+        "dist_atr": 1.966,
+        "distance_from_price_atr": 1.966,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 1.966,
+        "slope_20": 0.2989,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "COVID High",
+        "anchor_key": "covid_high",
+        "family": "global_event",
+        "anchor_date": "2020-09-02",
+        "priority": "macro",
+        "significance": "secular",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 37.07,
+        "pct_dist": 15.17,
+        "distance_from_price_pct": 15.17,
+        "dist_atr": 11.839,
+        "distance_from_price_atr": 11.839,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 11.839,
+        "slope_20": 0.2303,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "COVID Low",
+        "anchor_key": "covid_low",
+        "family": "global_event",
+        "anchor_date": "2020-03-23",
+        "priority": "macro",
+        "significance": "secular",
+        "supported": true,
+        "unavailable_reason": null,
+        "avwap": 36.3,
+        "pct_dist": 16.92,
+        "distance_from_price_pct": 16.92,
+        "dist_atr": 13.208,
+        "distance_from_price_atr": 13.208,
+        "role": "support",
+        "status": "Accepted above",
+        "reclaim": false,
+        "stretch_atr": 13.208,
+        "slope_20": 0.2423,
+        "slope_label": "rising",
+        "closes_above_20": 1.0
+      },
+      {
+        "anchor": "Earnings Anchor",
+        "anchor_key": "earnings",
+        "family": "earnings",
+        "anchor_date": null,
+        "avwap": null,
+        "pct_dist": null,
+        "distance_from_price_pct": null,
+        "dist_atr": null,
+        "distance_from_price_atr": null,
+        "role": "unavailable",
+        "status": "Unavailable",
+        "priority": "event",
+        "significance": "earnings",
+        "supported": false,
+        "unavailable_reason": "earnings event data is not available in v1",
+        "reclaim": null,
+        "stretch_atr": null,
+        "slope_20": null,
+        "slope_label": null,
+        "closes_above_20": null
+      },
+      {
+        "anchor": "Per-Symbol Event",
+        "anchor_key": "per_symbol_event",
+        "family": "per_symbol_event",
+        "anchor_date": null,
+        "avwap": null,
+        "pct_dist": null,
+        "distance_from_price_pct": null,
+        "dist_atr": null,
+        "distance_from_price_atr": null,
+        "role": "unavailable",
+        "status": "Unavailable",
+        "priority": "event",
+        "significance": "symbol_event",
+        "supported": false,
+        "unavailable_reason": "no per-symbol event anchor configured for this symbol",
+        "reclaim": null,
+        "stretch_atr": null,
+        "slope_20": null,
+        "slope_label": null,
+        "closes_above_20": null
+      }
+    ],
+    "volume_block": {
+      "volume_dryup_pct": 72.7,
+      "atr_compression_pct": 6.1,
+      "range_compression": 0.869,
+      "vol_contraction_5_20": 0.961,
+      "vol_contraction_10_50": 0.671,
+      "dollar_volume_log": 8.369,
+      "breakout_thrust_atr": null,
+      "weekly_vol_dryup": 0.619,
+      "weekly_atr_compression": 94.9,
+      "down_close_ratio": 0.4,
+      "relative_vol_label": "Very Low",
+      "compression_label": "Tight (<30th pct) - 6th percentile"
+    },
+    "confluence": {
+      "nearby_count": 1,
+      "nearby_levels": [
+        {
+          "name": "AVWAP MTD",
+          "value": 43.74,
+          "dist_atr": -0.071
+        }
+      ],
+      "cluster_role": "scattered"
+    },
+    "checklist": [
+      {
+        "item": "Higher timeframe trend",
+        "result": "fail",
+        "reason": "SPY below 200SMA (regime_spy_above_200sma=0.00)"
+      },
+      {
+        "item": "Weekly trend constructive",
+        "result": "pass",
+        "reason": "Price 4.0% above 10-week WMA"
+      },
+      {
+        "item": "Daily structure",
+        "result": "neutral",
+        "reason": "State=BASE but dist_to_pivot=-3.43 ATR (out of -2 to +0.5 range)"
+      },
+      {
+        "item": "Pivot clarity",
+        "result": "fail",
+        "reason": "Only 0 touches; flatness=0.57"
+      },
+      {
+        "item": "Compression present",
+        "result": "pass",
+        "reason": "ATR at 6th percentile (tight)"
+      },
+      {
+        "item": "Volume dry-up",
+        "result": "pass",
+        "reason": "Volume dry-up score: 0.73"
+      },
+      {
+        "item": "Relative strength",
+        "result": "pass",
+        "reason": "RS-63: +13.3% vs SPY"
+      },
+      {
+        "item": "YTD AVWAP acceptance",
+        "result": "pass",
+        "reason": "Price 2.82 ATR above YTD AVWAP"
+      },
+      {
+        "item": "MA alignment (above SMA50)",
+        "result": "pass",
+        "reason": "Price 0.6% above SMA50"
+      },
+      {
+        "item": "Not overextended",
+        "result": "pass",
+        "reason": "-3.43 ATR from pivot (within 3 ATR)"
+      },
+      {
+        "item": "Failure risk acceptable",
+        "result": "neutral",
+        "reason": "Failure risk unavailable"
+      },
+      {
+        "item": "Market regime supportive",
+        "result": "fail",
+        "reason": "SPY trend score: -1.00 (negative)"
+      },
+      {
+        "item": "R/R acceptable",
+        "result": "neutral",
+        "reason": "R/R not computable (missing levels)"
+      },
+      {
+        "item": "Base freshness",
+        "result": "pass",
+        "reason": "2 days in BASE (max 60)"
+      },
+      {
+        "item": "Score quality",
+        "result": "neutral",
+        "reason": "Composite score unavailable"
+      },
+      {
+        "item": "Base quality",
+        "result": "pass",
+        "reason": "Grade A: Tight closes (1.7% std)"
+      },
+      {
+        "item": "Continuation pattern",
+        "result": "neutral",
+        "reason": "No tight continuation pattern detected (NR7/3WT/tight5d)"
+      },
+      {
+        "item": "Clean air above pivot",
+        "result": "fail",
+        "reason": "Resistance close: only 0.1 ATR to MTD"
+      }
+    ],
+    "score_drivers": {
+      "bullish_signals": [
+        "ATR compressed to 6th pct - coiled",
+        "Volume dry-up score 0.73 - demand absorbed",
+        "RS-63: +13% vs SPY - outperforming",
+        "YTD AVWAP +2.8 ATR - accepted above cost basis",
+        "Weekly: 0.0 ATR above 10-week WMA"
+      ],
+      "bearish_signals": [],
+      "model_based": [
+        "composite_score",
+        "setup_score",
+        "trade_score",
+        "failure_risk",
+        "percentile_rank"
+      ],
+      "rule_based": [
+        "action_label",
+        "freshness_label",
+        "setup_classification",
+        "portfolio_guidance",
+        "state"
+      ],
+      "why_selected": "Selected because: ATR compressed to 6th pct - coiled; Volume dry-up score 0.73 - demand absorbed."
+    },
+    "assessments": {
+      "base_quality": {
+        "grade": "A",
+        "score": 0.877,
+        "label": "Base quality: A (0.88)",
+        "notes": [
+          "Tight closes (1.7% std)",
+          "ATR compressed vs prior range",
+          "5 NR days in last 15 \u2014 coiling"
+        ],
+        "components": {
+          "tightness_score": 1.0,
+          "atr_score": 0.709,
+          "nr_score": 1.0,
+          "down_score": 0.667,
+          "age_score": 1.0,
+          "close_std_pct": 1.7,
+          "nr_days": 5,
+          "down_ratio": 0.433
+        }
+      },
+      "continuation": {
+        "grade": "D",
+        "score": 0.0,
+        "strongest_pattern": "none",
+        "patterns": [],
+        "notes": []
+      },
+      "overhead_supply": {
+        "grade": "A",
+        "score": 0.196,
+        "supply_pct": 0.243,
+        "supply_zone": "light supply",
+        "notes": []
+      },
+      "breakout_integrity": {
+        "grade": "D",
+        "score": 0.206,
+        "volume_ratio": 1.56,
+        "close_location": 0.186,
+        "close_location_score": 0.0,
+        "volume_label": "Elevated (1.6x avg)",
+        "notes": [
+          "Closed in lower third of range \u2014 rejection risk"
+        ]
+      },
+      "clean_air": {
+        "grade": "D",
+        "score": 0.0,
+        "clean_air_atrs": 0.07,
+        "nearest_resistance_atrs": 0.07,
+        "nearest_resistance_label": "MTD",
+        "notes": [
+          "Resistance close: only 0.1 ATR to MTD"
+        ]
+      },
+      "chart_quality": {
+        "grade": "C",
+        "score": 0.439,
+        "ter": 0.173,
+        "up_close_pct": 0.7,
+        "notes": [
+          "Choppy chart: TER 0.17 \u2014 whipsaw risk",
+          "70% up-closes in last 10 days"
+        ]
+      }
+    },
+    "trend_state": {
+      "daily_trend_state": "above_sma50_flat",
+      "weekly_trend_state": "above_wma10_flat",
+      "daily_detail": {
+        "close_vs_sma50": 0.0062,
+        "close_vs_sma200": 0.0186,
+        "slope_50": 0.00079,
+        "ema20_note": "Below EMA20 (-0.7%)"
+      },
+      "weekly_detail": {
+        "weekly_dist_wma10": 0.04,
+        "weekly_trend_slope_26": -0.00074,
+        "weekly_rs_26": -0.0045,
+        "wma40_note": "Above 40-week WMA (+5.0%)"
+      },
+      "trend_summary": [
+        "SMA50 dist: +0.6%",
+        "SMA200 dist: +1.9%",
+        "WMA10 wk dist: +4.0%"
+      ]
+    }
+  },
+  "assessments": {
+    "base_quality": {
+      "grade": "A",
+      "score": 0.877,
+      "label": "Base quality: A (0.88)",
+      "notes": [
+        "Tight closes (1.7% std)",
+        "ATR compressed vs prior range",
+        "5 NR days in last 15 \u2014 coiling"
+      ],
+      "components": {
+        "tightness_score": 1.0,
+        "atr_score": 0.709,
+        "nr_score": 1.0,
+        "down_score": 0.667,
+        "age_score": 1.0,
+        "close_std_pct": 1.7,
+        "nr_days": 5,
+        "down_ratio": 0.433
+      }
+    },
+    "continuation": {
+      "grade": "D",
+      "score": 0.0,
+      "strongest_pattern": "none",
+      "patterns": [],
+      "notes": []
+    },
+    "overhead_supply": {
+      "grade": "A",
+      "score": 0.196,
+      "supply_pct": 0.243,
+      "supply_zone": "light supply",
+      "notes": []
+    },
+    "breakout_integrity": {
+      "grade": "D",
+      "score": 0.206,
+      "volume_ratio": 1.56,
+      "close_location": 0.186,
+      "close_location_score": 0.0,
+      "volume_label": "Elevated (1.6x avg)",
+      "notes": [
+        "Closed in lower third of range \u2014 rejection risk"
+      ]
+    },
+    "clean_air": {
+      "grade": "D",
+      "score": 0.0,
+      "clean_air_atrs": 0.07,
+      "nearest_resistance_atrs": 0.07,
+      "nearest_resistance_label": "MTD",
+      "notes": [
+        "Resistance close: only 0.1 ATR to MTD"
+      ]
+    },
+    "chart_quality": {
+      "grade": "C",
+      "score": 0.439,
+      "ter": 0.173,
+      "up_close_pct": 0.7,
+      "notes": [
+        "Choppy chart: TER 0.17 \u2014 whipsaw risk",
+        "70% up-closes in last 10 days"
+      ]
+    }
+  },
+  "ma_table": [
+    {
+      "name": "SMA5",
+      "value": 44.64,
+      "pct_dist": -2.16,
+      "slope": "rising",
+      "bias": "Stays rising if close > 45.17",
+      "need_tomorrow": 45.17,
+      "tomorrow_bias": "headwind"
+    },
+    {
+      "name": "SMA10",
+      "value": 44.37,
+      "pct_dist": -1.53,
+      "slope": "rising",
+      "bias": "Stays rising if close > 43.78",
+      "need_tomorrow": 43.78,
+      "tomorrow_bias": "neutral"
+    },
+    {
+      "name": "SMA20",
+      "value": 43.9,
+      "pct_dist": -0.45,
+      "slope": "rising",
+      "bias": "Stays rising if close > 43.47",
+      "need_tomorrow": 43.47,
+      "tomorrow_bias": "neutral"
+    },
+    {
+      "name": "SMA50",
+      "value": 43.43,
+      "pct_dist": 0.62,
+      "slope": "rising",
+      "bias": "Stays rising if close > 41.65",
+      "need_tomorrow": 41.65,
+      "tomorrow_bias": "tailwind"
+    },
+    {
+      "name": "SMA200",
+      "value": 42.9,
+      "pct_dist": 1.83,
+      "slope": "rising",
+      "bias": "Stays rising if close > 40.64",
+      "need_tomorrow": 40.64,
+      "tomorrow_bias": "tailwind"
+    },
+    {
+      "name": "EMA20",
+      "value": 43.99,
+      "pct_dist": -0.67,
+      "slope": "rising",
+      "bias": "Stays rising if close > 43.99",
+      "need_tomorrow": 43.99,
+      "tomorrow_bias": "headwind"
+    }
+  ],
+  "avwap_table": [
+    {
+      "anchor": "Swing Low",
+      "anchor_key": "swing_low",
+      "family": "swing_low",
+      "anchor_date": "2026-01-08",
+      "priority": "primary",
+      "significance": "structural",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.2,
+      "pct_dist": 3.44,
+      "distance_from_price_pct": 3.44,
+      "dist_atr": 2.685,
+      "distance_from_price_atr": 2.685,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 2.685,
+      "slope_20": 0.2979,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "YTD",
+      "anchor_key": "ytd",
+      "family": "ytd",
+      "anchor_date": "2026-01-02",
+      "priority": "primary",
+      "significance": "calendar",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.12,
+      "pct_dist": 3.61,
+      "distance_from_price_pct": 3.61,
+      "dist_atr": 2.821,
+      "distance_from_price_atr": 2.821,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 2.821,
+      "slope_20": 0.3042,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "MTD",
+      "anchor_key": "mtd",
+      "family": "mtd",
+      "anchor_date": "2026-12-01",
+      "priority": "secondary",
+      "significance": "calendar",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 43.74,
+      "pct_dist": -0.1,
+      "distance_from_price_pct": -0.1,
+      "dist_atr": -0.08,
+      "distance_from_price_atr": -0.08,
+      "role": "testing",
+      "status": "Testing",
+      "reclaim": false,
+      "stretch_atr": 0.08,
+      "slope_20": 1.1422,
+      "slope_label": "rising",
+      "closes_above_20": 0.7
+    },
+    {
+      "anchor": "Breakout Day",
+      "anchor_key": "breakout_day",
+      "family": "breakout_day",
+      "anchor_date": "2026-07-16",
+      "priority": "secondary",
+      "significance": "lifecycle",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.99,
+      "pct_dist": 1.61,
+      "distance_from_price_pct": 1.61,
+      "dist_atr": 1.26,
+      "distance_from_price_atr": 1.26,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 1.26,
+      "slope_20": 0.3702,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "Swing High",
+      "anchor_key": "swing_high",
+      "family": "swing_high",
+      "anchor_date": "2026-07-28",
+      "priority": "secondary",
+      "significance": "structural",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.93,
+      "pct_dist": 1.77,
+      "distance_from_price_pct": 1.77,
+      "dist_atr": 1.384,
+      "distance_from_price_atr": 1.384,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 1.384,
+      "slope_20": 0.4226,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "WTD",
+      "anchor_key": "wtd",
+      "family": "wtd",
+      "anchor_date": "2026-12-28",
+      "priority": "secondary",
+      "significance": "calendar",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 44.56,
+      "pct_dist": -1.97,
+      "distance_from_price_pct": -1.97,
+      "dist_atr": -1.536,
+      "distance_from_price_atr": -1.536,
+      "role": "resistance",
+      "status": "Accepted below",
+      "reclaim": null,
+      "stretch_atr": 1.536,
+      "slope_20": -1.4158,
+      "slope_label": "falling",
+      "closes_above_20": null
+    },
+    {
+      "anchor": "Ceasefire",
+      "anchor_key": "ceasefire",
+      "family": "global_event",
+      "anchor_date": "2026-03-18",
+      "priority": "macro",
+      "significance": "event",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.65,
+      "pct_dist": 2.4,
+      "distance_from_price_pct": 2.4,
+      "dist_atr": 1.873,
+      "distance_from_price_atr": 1.873,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 1.873,
+      "slope_20": 0.2977,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "War Start",
+      "anchor_key": "war_start",
+      "family": "global_event",
+      "anchor_date": "2026-03-10",
+      "priority": "macro",
+      "significance": "event",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 42.6,
+      "pct_dist": 2.52,
+      "distance_from_price_pct": 2.52,
+      "dist_atr": 1.966,
+      "distance_from_price_atr": 1.966,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 1.966,
+      "slope_20": 0.2989,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "COVID High",
+      "anchor_key": "covid_high",
+      "family": "global_event",
+      "anchor_date": "2020-09-02",
+      "priority": "macro",
+      "significance": "secular",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 37.07,
+      "pct_dist": 15.17,
+      "distance_from_price_pct": 15.17,
+      "dist_atr": 11.839,
+      "distance_from_price_atr": 11.839,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 11.839,
+      "slope_20": 0.2303,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "COVID Low",
+      "anchor_key": "covid_low",
+      "family": "global_event",
+      "anchor_date": "2020-03-23",
+      "priority": "macro",
+      "significance": "secular",
+      "supported": true,
+      "unavailable_reason": null,
+      "avwap": 36.3,
+      "pct_dist": 16.92,
+      "distance_from_price_pct": 16.92,
+      "dist_atr": 13.208,
+      "distance_from_price_atr": 13.208,
+      "role": "support",
+      "status": "Accepted above",
+      "reclaim": false,
+      "stretch_atr": 13.208,
+      "slope_20": 0.2423,
+      "slope_label": "rising",
+      "closes_above_20": 1.0
+    },
+    {
+      "anchor": "Earnings Anchor",
+      "anchor_key": "earnings",
+      "family": "earnings",
+      "anchor_date": null,
+      "avwap": null,
+      "pct_dist": null,
+      "distance_from_price_pct": null,
+      "dist_atr": null,
+      "distance_from_price_atr": null,
+      "role": "unavailable",
+      "status": "Unavailable",
+      "priority": "event",
+      "significance": "earnings",
+      "supported": false,
+      "unavailable_reason": "earnings event data is not available in v1",
+      "reclaim": null,
+      "stretch_atr": null,
+      "slope_20": null,
+      "slope_label": null,
+      "closes_above_20": null
+    },
+    {
+      "anchor": "Per-Symbol Event",
+      "anchor_key": "per_symbol_event",
+      "family": "per_symbol_event",
+      "anchor_date": null,
+      "avwap": null,
+      "pct_dist": null,
+      "distance_from_price_pct": null,
+      "dist_atr": null,
+      "distance_from_price_atr": null,
+      "role": "unavailable",
+      "status": "Unavailable",
+      "priority": "event",
+      "significance": "symbol_event",
+      "supported": false,
+      "unavailable_reason": "no per-symbol event anchor configured for this symbol",
+      "reclaim": null,
+      "stretch_atr": null,
+      "slope_20": null,
+      "slope_label": null,
+      "closes_above_20": null
+    }
+  ],
+  "volume_block": {
+    "volume_dryup_pct": 72.7,
+    "atr_compression_pct": 6.1,
+    "range_compression": 0.869,
+    "vol_contraction_5_20": 0.961,
+    "vol_contraction_10_50": 0.671,
+    "dollar_volume_log": 8.369,
+    "breakout_thrust_atr": null,
+    "weekly_vol_dryup": 0.619,
+    "weekly_atr_compression": 94.9,
+    "down_close_ratio": 0.4,
+    "relative_vol_label": "Very Low",
+    "compression_label": "Tight (<30th pct) - 6th percentile"
+  },
+  "confluence": {
+    "nearby_count": 1,
+    "nearby_levels": [
+      {
+        "name": "AVWAP MTD",
+        "value": 43.74,
+        "dist_atr": -0.071
+      }
+    ],
+    "cluster_role": "scattered"
+  },
+  "checklist": [
+    {
+      "item": "Higher timeframe trend",
+      "result": "fail",
+      "reason": "SPY below 200SMA (regime_spy_above_200sma=0.00)"
+    },
+    {
+      "item": "Weekly trend constructive",
+      "result": "pass",
+      "reason": "Price 4.0% above 10-week WMA"
+    },
+    {
+      "item": "Daily structure",
+      "result": "neutral",
+      "reason": "State=BASE but dist_to_pivot=-3.43 ATR (out of -2 to +0.5 range)"
+    },
+    {
+      "item": "Pivot clarity",
+      "result": "fail",
+      "reason": "Only 0 touches; flatness=0.57"
+    },
+    {
+      "item": "Compression present",
+      "result": "pass",
+      "reason": "ATR at 6th percentile (tight)"
+    },
+    {
+      "item": "Volume dry-up",
+      "result": "pass",
+      "reason": "Volume dry-up score: 0.73"
+    },
+    {
+      "item": "Relative strength",
+      "result": "pass",
+      "reason": "RS-63: +13.3% vs SPY"
+    },
+    {
+      "item": "YTD AVWAP acceptance",
+      "result": "pass",
+      "reason": "Price 2.82 ATR above YTD AVWAP"
+    },
+    {
+      "item": "MA alignment (above SMA50)",
+      "result": "pass",
+      "reason": "Price 0.6% above SMA50"
+    },
+    {
+      "item": "Not overextended",
+      "result": "pass",
+      "reason": "-3.43 ATR from pivot (within 3 ATR)"
+    },
+    {
+      "item": "Failure risk acceptable",
+      "result": "neutral",
+      "reason": "Failure risk unavailable"
+    },
+    {
+      "item": "Market regime supportive",
+      "result": "fail",
+      "reason": "SPY trend score: -1.00 (negative)"
+    },
+    {
+      "item": "R/R acceptable",
+      "result": "neutral",
+      "reason": "R/R not computable (missing levels)"
+    },
+    {
+      "item": "Base freshness",
+      "result": "pass",
+      "reason": "2 days in BASE (max 60)"
+    },
+    {
+      "item": "Score quality",
+      "result": "neutral",
+      "reason": "Composite score unavailable"
+    },
+    {
+      "item": "Base quality",
+      "result": "pass",
+      "reason": "Grade A: Tight closes (1.7% std)"
+    },
+    {
+      "item": "Continuation pattern",
+      "result": "neutral",
+      "reason": "No tight continuation pattern detected (NR7/3WT/tight5d)"
+    },
+    {
+      "item": "Clean air above pivot",
+      "result": "fail",
+      "reason": "Resistance close: only 0.1 ATR to MTD"
+    }
+  ],
+  "score_drivers": {
+    "bullish_signals": [
+      "ATR compressed to 6th pct - coiled",
+      "Volume dry-up score 0.73 - demand absorbed",
+      "RS-63: +13% vs SPY - outperforming",
+      "YTD AVWAP +2.8 ATR - accepted above cost basis",
+      "Weekly: 0.0 ATR above 10-week WMA"
+    ],
+    "bearish_signals": [],
+    "model_based": [
+      "composite_score",
+      "setup_score",
+      "trade_score",
+      "failure_risk",
+      "percentile_rank"
+    ],
+    "rule_based": [
+      "action_label",
+      "freshness_label",
+      "setup_classification",
+      "portfolio_guidance",
+      "state"
+    ],
+    "why_selected": "Selected because: ATR compressed to 6th pct - coiled; Volume dry-up score 0.73 - demand absorbed."
+  },
+  "trend_state": {
+    "daily_trend_state": "above_sma50_flat",
+    "weekly_trend_state": "above_wma10_flat",
+    "daily_detail": {
+      "close_vs_sma50": 0.0062,
+      "close_vs_sma200": 0.0186,
+      "slope_50": 0.00079,
+      "ema20_note": "Below EMA20 (-0.7%)"
+    },
+    "weekly_detail": {
+      "weekly_dist_wma10": 0.04,
+      "weekly_trend_slope_26": -0.00074,
+      "weekly_rs_26": -0.0045,
+      "wma40_note": "Above 40-week WMA (+5.0%)"
+    },
+    "trend_summary": [
+      "SMA50 dist: +0.6%",
+      "SMA200 dist: +1.9%",
+      "WMA10 wk dist: +4.0%"
+    ]
+  },
+  "ai_note": "[XLRE \u2014 Rule-based note]\n\nSetup\nTrend remains constructive while price works through a pullback\n\nWhy It Matters Now\nRS-63 is +13% vs SPY; ATR compression is supportive at the 6th percentile; Volume dry-up score 0.73 supports absorption\n\nEntry Idea\nTreat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.\n\nRisk/Invalidation\nPullback can deepen if support does not hold on the first test.\n\nTargets\n$46.74 | $47.58 | $48.42\n\nVerdict\nConstructive pullback watch. Treat this as a pullback plan, not a breakout card. Treat as a pullback setup, not a breakout chase. Preferred add zone is near $45.07; confirm support before entry.",
+  "chart_weekly": "charts/XLRE_weekly.png",
+  "chart_daily": "charts/XLRE_daily.png",
+  "chart_intraday": null,
+  "intraday_policy": "daily_only",
+  "intraday_available": false,
+  "intraday_used_in_qualification": false,
+  "intraday_note": "Intraday confirmation is not part of v1 qualification; surfaced setup truth is daily/weekly only.",
+  "surfaced_in_top": true,
+  "surface_section": "pullback",
+  "not_surfaced_reason": null,
+  "selector_blockers": []
+}
